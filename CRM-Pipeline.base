@@ -1,0 +1,51 @@
+filters:
+  and:
+    - file.inFolder("CRM")
+    - 'type == "deal"'
+formulas:
+  weighted_value: '(deal_value * probability / 100).round(0)'
+properties:
+  company:
+    displayName: Company
+  stage:
+    displayName: Stage
+  deal_value:
+    displayName: Deal value (USD)
+  probability:
+    displayName: Win odds (%)
+  formula.weighted_value:
+    displayName: Weighted value
+  owner:
+    displayName: Owner
+  next_step_date:
+    displayName: Next step
+views:
+  - type: table
+    name: Active pipeline
+    filters:
+      and:
+        - 'stage != "Closed Lost"'
+    order:
+      - file.name
+      - company
+      - stage
+      - deal_value
+      - probability
+      - formula.weighted_value
+      - owner
+      - next_step_date
+    sort:
+      - property: deal_value
+        direction: DESC
+  - type: table
+    name: All accounts
+    order:
+      - file.name
+      - company
+      - stage
+      - deal_value
+      - owner
+      - last_contact
+    sort:
+      - property: next_step_date
+        direction: ASC

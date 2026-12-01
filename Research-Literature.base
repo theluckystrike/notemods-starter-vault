@@ -1,0 +1,48 @@
+filters:
+  and:
+    - file.inFolder("Research")
+    - 'type == "literature"'
+formulas:
+  citation_label: 'author + " (" + year.toString() + ")"'
+properties:
+  author:
+    displayName: Author
+  year:
+    displayName: Year
+  topic:
+    displayName: Topic
+  status:
+    displayName: Reading status
+  rating:
+    displayName: Rating
+  formula.citation_label:
+    displayName: Citation
+views:
+  - type: table
+    name: Reading queue
+    filters:
+      and:
+        - 'status != "Archived"'
+    order:
+      - file.name
+      - formula.citation_label
+      - topic
+      - status
+      - rating
+    sort:
+      - property: rating
+        direction: DESC
+  - type: table
+    name: High impact papers
+    filters:
+      and:
+        - 'rating >= 4'
+    order:
+      - file.name
+      - author
+      - year
+      - topic
+      - rating
+    sort:
+      - property: year
+        direction: DESC

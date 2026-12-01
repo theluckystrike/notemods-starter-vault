@@ -1,0 +1,52 @@
+filters:
+  and:
+    - file.inFolder("Sprints")
+    - 'type == "sprint-task"'
+formulas:
+  is_overdue: 'if(due_date && status != "Done", date(due_date) < today(), false)'
+properties:
+  sprint:
+    displayName: Sprint
+  status:
+    displayName: Status
+  priority:
+    displayName: Priority
+  estimate_hrs:
+    displayName: Hours
+  assignee:
+    displayName: Owner
+  due_date:
+    displayName: Due date
+  formula.is_overdue:
+    displayName: Overdue
+views:
+  - type: table
+    name: Current sprint
+    filters:
+      and:
+        - 'status != "Done"'
+    order:
+      - file.name
+      - sprint
+      - status
+      - priority
+      - estimate_hrs
+      - assignee
+      - due_date
+      - formula.is_overdue
+    sort:
+      - property: priority
+        direction: ASC
+  - type: table
+    name: Full sprint backlog
+    order:
+      - file.name
+      - sprint
+      - status
+      - priority
+      - estimate_hrs
+      - assignee
+      - due_date
+    sort:
+      - property: due_date
+        direction: ASC
