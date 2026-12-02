@@ -40,6 +40,6 @@ Each `.zip` archive unpacks as a standalone local Obsidian vault with `.obsidian
 
 The starter vault and every NoteMods core plugin stay free and open source under the MIT license. You never need a cloud account or an external vector database to search your notes or run Bases views.
 
-If you want 2-hop graph-RAG packing, automatic secret scrubbing, MCP JSON-RPC manifest exports, and Pro features across the full NoteMods suite, you can lock NoteMods Pro at the $15 lifetime founding price before December 31, 2026. Pricing moves to $29 in 2027.
+If you want 2-hop graph-RAG packing, automatic secret scrubbing, MCP JSON-RPC manifest exports, and Pro features across the full NoteMods suite, one lifetime license is now $29 once. Over 150 licenses have been sold and the $15 founding tier is closed. Pricing moves to $49 next, then $79.
 
-Get the $15 lifetime Pro lock at [notemods.com/pro/go?p=starter-vault&s=vault](https://notemods.com/pro/go?p=starter-vault&s=vault).
+Get the $29 one-time Pro license at [notemods.com/pro/go?p=starter-vault&s=vault](https://notemods.com/pro/go?p=starter-vault&s=vault).

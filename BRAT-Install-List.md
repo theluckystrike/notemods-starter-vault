@@ -26,4 +26,4 @@ Install the official BRAT plugin once from Obsidian Community Plugins, then add 
 
 Every NoteMods plugin ships with a free MIT core. Visit [notemods.com/install-now/](https://notemods.com/install-now/) for copyable slugs across all 63 live releases.
 
-Lock NoteMods Pro for $15 one time before December 31, 2026 (moves to $29 in 2027) at [notemods.com/pro/go?p=starter-vault&s=vault](https://notemods.com/pro/go?p=starter-vault&s=vault).
+Get NoteMods Pro for $29 once (150 licenses sold, $15 founding tier closed, moving to $49 next then $79) at [notemods.com/pro/go?p=starter-vault&s=vault](https://notemods.com/pro/go?p=starter-vault&s=vault).
