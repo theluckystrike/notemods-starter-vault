@@ -19,6 +19,23 @@ Unzip the folder, open it as an Obsidian vault, and click any `.base` file in th
 3. Open `CRM-Pipeline.base`, `Engineering-Sprints.base`, or `Research-Literature.base` to explore the live table views and formulas.
 4. Open `BRAT-Install-List.md` to install `vault-semantic-mcp` and the Bases plugins through BRAT, then copy your agent config from `MCP-Agent-Setup.md`.
 
+## Download all 10 starter vault packs
+
+Each `.zip` archive unpacks as a standalone local Obsidian vault with `.obsidian/` settings, live `.base` views, populated sample notes, and a curated BRAT install list.
+
+| Pack | Release | Download | Focus |
+| --- | --- | --- | --- |
+| Agentic and Bases Starter Vault | v1.0.0 | [notemods-starter-vault.zip](https://github.com/theluckystrike/notemods-starter-vault/releases/download/v1.0.0/notemods-starter-vault.zip) | CRM pipeline, engineering sprints, research literature, MCP setup |
+| Academic PhD Vault | v1.1.0 | [academic-phd-vault.zip](https://github.com/theluckystrike/notemods-starter-vault/releases/download/v1.1.0/academic-phd-vault.zip) | Literature matrix, BibTeX paper notes, Pandoc crossref notes |
+| Indie Founder OS Vault | v1.1.0 | [indie-founder-os-vault.zip](https://github.com/theluckystrike/notemods-starter-vault/releases/download/v1.1.0/indie-founder-os-vault.zip) | MRR CRM, shipping sprint tracker, monthly KPI snapshots |
+| AI Agent Memory Vault | v1.1.0 | [ai-agent-memory-vault.zip](https://github.com/theluckystrike/notemods-starter-vault/releases/download/v1.1.0/ai-agent-memory-vault.zip) | ADR context Base, `CLAUDE.md` and `AGENTS.md` templates, local MCP |
+| Author and Screenwriter Vault | v1.1.0 | [author-screenwriter-vault.zip](https://github.com/theluckystrike/notemods-starter-vault/releases/download/v1.1.0/author-screenwriter-vault.zip) | Scenes and chapters Base, Fountain screenplay sample, character sheets |
+| Software Architect Vault | v1.1.0 | [software-architect-vault.zip](https://github.com/theluckystrike/notemods-starter-vault/releases/download/v1.1.0/software-architect-vault.zip) | Architecture and API catalog, OpenAPI 3.1 YAML, Graphviz DOT diagrams |
+| Product Manager OS Vault | v1.2.0 | [product-manager-os-vault.zip](https://github.com/theluckystrike/notemods-starter-vault/releases/download/v1.2.0/product-manager-os-vault.zip) | RICE feature roadmap, OKR tracker, PRDs, quarterly roadmap, sprint retros |
+| Freelance Agency CRM Vault | v1.2.0 | [freelance-agency-crm-vault.zip](https://github.com/theluckystrike/notemods-starter-vault/releases/download/v1.2.0/freelance-agency-crm-vault.zip) | Client pipeline CRM, invoice and retainer tracker, proposal and SOW templates |
+| Medical and Law Student Vault | v1.2.0 | [medical-law-student-vault.zip](https://github.com/theluckystrike/notemods-starter-vault/releases/download/v1.2.0/medical-law-student-vault.zip) | Spaced-repetition queue, exam planner, IRAC case briefs, Cornell lectures |
+| DevOps and SRE Runbook Vault | v1.2.0 | [devops-sre-runbook-vault.zip](https://github.com/theluckystrike/notemods-starter-vault/releases/download/v1.2.0/devops-sre-runbook-vault.zip) | Blameless postmortems, service SLA error budgets, on-call runbooks, ADRs |
+
 ## License and NoteMods Pro
 
 The starter vault and every NoteMods core plugin stay free and open source under the MIT license. You never need a cloud account or an external vector database to search your notes or run Bases views.
