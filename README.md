@@ -19,7 +19,7 @@ Unzip the folder, open it as an Obsidian vault, and click any `.base` file in th
 3. Open `CRM-Pipeline.base`, `Engineering-Sprints.base`, or `Research-Literature.base` to explore the live table views and formulas.
 4. Open `BRAT-Install-List.md` to install `vault-semantic-mcp` and the Bases plugins through BRAT, then copy your agent config from `MCP-Agent-Setup.md`.
 
-## Download all 10 starter vault packs
+## Download all 15 starter vault packs
 
 Each `.zip` archive unpacks as a standalone local Obsidian vault with `.obsidian/` settings, live `.base` views, populated sample notes, and a curated BRAT install list.
 
@@ -35,6 +35,11 @@ Each `.zip` archive unpacks as a standalone local Obsidian vault with `.obsidian
 | Freelance Agency CRM Vault | v1.2.0 | [freelance-agency-crm-vault.zip](https://github.com/theluckystrike/notemods-starter-vault/releases/download/v1.2.0/freelance-agency-crm-vault.zip) | Client pipeline CRM, invoice and retainer tracker, proposal and SOW templates |
 | Medical and Law Student Vault | v1.2.0 | [medical-law-student-vault.zip](https://github.com/theluckystrike/notemods-starter-vault/releases/download/v1.2.0/medical-law-student-vault.zip) | Spaced-repetition queue, exam planner, IRAC case briefs, Cornell lectures |
 | DevOps and SRE Runbook Vault | v1.2.0 | [devops-sre-runbook-vault.zip](https://github.com/theluckystrike/notemods-starter-vault/releases/download/v1.2.0/devops-sre-runbook-vault.zip) | Blameless postmortems, service SLA error budgets, on-call runbooks, ADRs |
+| YouTube Creator Studio Vault | v1.3.0 | [youtube-creator-studio-vault.zip](https://github.com/theluckystrike/notemods-starter-vault/releases/download/v1.3.0/youtube-creator-studio-vault.zip) | Content calendar Base, sponsor CRM with weighted deals, video script templates |
+| Real Estate Investor Vault | v1.3.0 | [real-estate-investor-vault.zip](https://github.com/theluckystrike/notemods-starter-vault/releases/download/v1.3.0/real-estate-investor-vault.zip) | Deal pipeline Base with live cap-rate and NOI formulas, property inspection templates |
+| Language Immersion Vault | v1.3.0 | [language-immersion-vault.zip](https://github.com/theluckystrike/notemods-starter-vault/releases/download/v1.3.0/language-immersion-vault.zip) | CEFR vocabulary Base, daily immersion log, spaced-repetition mastery tracker |
+| Executive CEO OS Vault | v1.3.0 | [executive-ceo-os-vault.zip](https://github.com/theluckystrike/notemods-starter-vault/releases/download/v1.3.0/executive-ceo-os-vault.zip) | Board prep Base, leadership 1-on-1 ledger, quarterly strategy memos |
+| Personal Fitness and Nutrition Vault | v1.3.0 | [personal-fitness-nutrition-vault.zip](https://github.com/theluckystrike/notemods-starter-vault/releases/download/v1.3.0/personal-fitness-nutrition-vault.zip) | Workout log Base with live tonnage, macro calorie tracker, PR milestones |
 
 ## License and NoteMods Pro
 
