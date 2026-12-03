@@ -19,7 +19,7 @@ Unzip the folder, open it as an Obsidian vault, and click any `.base` file in th
 3. Open `CRM-Pipeline.base`, `Engineering-Sprints.base`, or `Research-Literature.base` to explore the live table views and formulas.
 4. Open `BRAT-Install-List.md` to install `vault-semantic-mcp` and the Bases plugins through BRAT, then copy your agent config from `MCP-Agent-Setup.md`.
 
-## Download all 20 starter vault packs
+## Download all 25 starter vault packs
 
 Each `.zip` archive unpacks as a standalone local Obsidian vault with `.obsidian/` settings, live `.base` views, populated sample notes, and a curated BRAT install list.
 
@@ -45,6 +45,11 @@ Each `.zip` archive unpacks as a standalone local Obsidian vault with `.obsidian
 | Podcast and Newsletter Vault | v1.4.0 | [podcast-newsletter-vault.zip](https://github.com/theluckystrike/notemods-starter-vault/releases/download/v1.4.0/podcast-newsletter-vault.zip) | Episode pipeline Base, guest CRM, sponsor calendar with eCPM formulas |
 | PhD Grant Writing Vault | v1.4.0 | [phd-grant-writing-vault.zip](https://github.com/theluckystrike/notemods-starter-vault/releases/download/v1.4.0/phd-grant-writing-vault.zip) | Grant deadlines Base, literature matrix, reviewer response notes |
 | UX Research Repository Vault | v1.4.0 | [ux-research-repository-vault.zip](https://github.com/theluckystrike/notemods-starter-vault/releases/download/v1.4.0/ux-research-repository-vault.zip) | User interview Base, insight affinity tags, moderated usability test scripts |
+| Legal and Contract Review Vault | v1.5.0 | [legal-contract-review-vault.zip](https://github.com/theluckystrike/notemods-starter-vault/releases/download/v1.5.0/legal-contract-review-vault.zip) | Contract register Base, clause risk matrix, MSA, DPA, and NDA review notes |
+| Indie SaaS Roadmap Vault | v1.5.0 | [indie-saas-roadmap-vault.zip](https://github.com/theluckystrike/notemods-starter-vault/releases/download/v1.5.0/indie-saas-roadmap-vault.zip) | Release roadmap Base with ICE scoring, churn experiments, and feature specs |
+| Venture and Angel Deal Flow Vault | v1.5.0 | [venture-angel-dealflow-vault.zip](https://github.com/theluckystrike/notemods-starter-vault/releases/download/v1.5.0/venture-angel-dealflow-vault.zip) | Deal pipeline Base with ownership math, portfolio MOIC ledger, seed memos |
+| Tabletop RPG Worldbuilder Vault | v1.5.0 | [tabletop-rpg-worldbuilder-vault.zip](https://github.com/theluckystrike/notemods-starter-vault/releases/download/v1.5.0/tabletop-rpg-worldbuilder-vault.zip) | NPC factions Base with standing formulas, campaign session log, NPC dossiers |
+| Trading and Investing Journal Vault | v1.5.0 | [quant-trading-journal-vault.zip](https://github.com/theluckystrike/notemods-starter-vault/releases/download/v1.5.0/quant-trading-journal-vault.zip) | Trade ledger Base with live R-multiple formulas, setup playbooks, review notes |
 
 ## License and NoteMods Pro
 
