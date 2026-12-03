@@ -19,7 +19,7 @@ Unzip the folder, open it as an Obsidian vault, and click any `.base` file in th
 3. Open `CRM-Pipeline.base`, `Engineering-Sprints.base`, or `Research-Literature.base` to explore the live table views and formulas.
 4. Open `BRAT-Install-List.md` to install `vault-semantic-mcp` and the Bases plugins through BRAT, then copy your agent config from `MCP-Agent-Setup.md`.
 
-## Download all 15 starter vault packs
+## Download all 20 starter vault packs
 
 Each `.zip` archive unpacks as a standalone local Obsidian vault with `.obsidian/` settings, live `.base` views, populated sample notes, and a curated BRAT install list.
 
@@ -40,11 +40,14 @@ Each `.zip` archive unpacks as a standalone local Obsidian vault with `.obsidian
 | Language Immersion Vault | v1.3.0 | [language-immersion-vault.zip](https://github.com/theluckystrike/notemods-starter-vault/releases/download/v1.3.0/language-immersion-vault.zip) | CEFR vocabulary Base, daily immersion log, spaced-repetition mastery tracker |
 | Executive CEO OS Vault | v1.3.0 | [executive-ceo-os-vault.zip](https://github.com/theluckystrike/notemods-starter-vault/releases/download/v1.3.0/executive-ceo-os-vault.zip) | Board prep Base, leadership 1-on-1 ledger, quarterly strategy memos |
 | Personal Fitness and Nutrition Vault | v1.3.0 | [personal-fitness-nutrition-vault.zip](https://github.com/theluckystrike/notemods-starter-vault/releases/download/v1.3.0/personal-fitness-nutrition-vault.zip) | Workout log Base with live tonnage, macro calorie tracker, PR milestones |
+| Cybersecurity Pentest Vault | v1.4.0 | [cybersecurity-pentest-vault.zip](https://github.com/theluckystrike/notemods-starter-vault/releases/download/v1.4.0/cybersecurity-pentest-vault.zip) | Vulnerability log Base with live CVSS priority, engagement scope tracker |
+| Ecommerce Brand Ops Vault | v1.4.0 | [ecommerce-brand-ops-vault.zip](https://github.com/theluckystrike/notemods-starter-vault/releases/download/v1.4.0/ecommerce-brand-ops-vault.zip) | SKU margin catalog Base, supplier lead-time notes, ad ROAS log |
+| Podcast and Newsletter Vault | v1.4.0 | [podcast-newsletter-vault.zip](https://github.com/theluckystrike/notemods-starter-vault/releases/download/v1.4.0/podcast-newsletter-vault.zip) | Episode pipeline Base, guest CRM, sponsor calendar with eCPM formulas |
+| PhD Grant Writing Vault | v1.4.0 | [phd-grant-writing-vault.zip](https://github.com/theluckystrike/notemods-starter-vault/releases/download/v1.4.0/phd-grant-writing-vault.zip) | Grant deadlines Base, literature matrix, reviewer response notes |
+| UX Research Repository Vault | v1.4.0 | [ux-research-repository-vault.zip](https://github.com/theluckystrike/notemods-starter-vault/releases/download/v1.4.0/ux-research-repository-vault.zip) | User interview Base, insight affinity tags, moderated usability test scripts |
 
 ## License and NoteMods Pro
 
 The starter vault and every NoteMods core plugin stay free and open source under the MIT license. You never need a cloud account or an external vector database to search your notes or run Bases views.
 
-If you want 2-hop graph-RAG packing, automatic secret scrubbing, MCP JSON-RPC manifest exports, and Pro features across the full NoteMods suite, one lifetime license is now $29 once. Over 150 licenses have been sold and the $15 founding tier is closed. Pricing moves to $49 next, then $79.
-
-Get the $29 one-time Pro license at [notemods.com/pro/go?p=starter-vault&s=vault](https://notemods.com/pro/go?p=starter-vault&s=vault).
+If you want 2-hop graph-RAG packing, automatic secret scrubbing, MCP JSON-RPC manifest exports, and Pro features across the full NoteMods suite, one lifetime license is [$29 once](https://github.com/sponsors/theluckystrike/sponsorships?tier_id=690565) or [$9 a month](https://github.com/sponsors/theluckystrike/sponsorships?tier_id=690564). Over 150 licenses have been sold and the $15 founding tier is closed. Pricing moves to $49 next, then $79.
